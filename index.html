@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Altitude Trails – Small-group guided Himalayan treks</title>
+  <meta name="description"
+    content="Small-group guided treks in the Indian Himalaya with local guides, safe pacing and no crowds.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Instrument+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav-in">
+      <a href="#top" class="logo" aria-label="Altitude Trails home">Altitude<span>Trails</span></a>
+      <nav class="links" aria-label="Primary">
+        <a href="#treks">Treks</a><a href="#why">Why us</a><a href="#stories">Stories</a><a href="#inquire">Contact</a>
+      </nav>
+      <a href="#inquire" class="btn btn-primary btn-sm">Plan my trek</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"
+        aria-controls="drawer"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <a href="#treks">Treks</a><a href="#why">Why us</a><a href="#stories">Stories</a><a href="#inquire">Contact</a>
+      <a href="#inquire" class="btn btn-primary">Plan my trek</a>
+    </nav>
+  </div>
+
+  <main id="main">
+    <section class="hero">
+      <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=80"
+        alt="Snow-capped Himalayan ridge at sunrise" width="2000" height="1333" fetchpriority="high">
+      <div class="wrap hero-in">
+        <h1>Walk the high Himalaya, without the crowds</h1>
+        <p>Small-group treks led by local guides, paced for your body and planned around the weather.</p>
+        <div class="cta-row">
+          <a href="#inquire" class="btn btn-light">Plan my trek</a>
+          <a href="#treks" class="btn btn-ghost">See the treks</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="treks" aria-labelledby="treks-h">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <h2 id="treks-h">Treks for every kind of legs</h2>
+            <p class="muted">Four routes, groups capped at 10.</p>
+          </div>
+          <div class="arrows">
+            <button class="arrow" id="prev" aria-label="Previous treks">&#8592;</button>
+            <button class="arrow" id="next" aria-label="Next treks">&#8594;</button>
+          </div>
+        </div>
+        <div class="track" id="track" tabindex="0" role="region" aria-label="Featured treks, scroll horizontally">
+          <article class="card">
+            <img loading="lazy"
+              src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=900&q=75"
+              alt="Hiker on a forest trail" width="900" height="600">
+            <div class="card-b">
+              <h3>Kuari Pass</h3>
+              <p class="muted">6 days · Easy–moderate</p>
+              <button class="link" data-trek="0">View details</button>
+            </div>
+          </article>
+          <article class="card">
+            <img loading="lazy"
+              src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=900&q=75"
+              alt="Snowy peaks above a valley" width="900" height="600">
+            <div class="card-b">
+              <h3>Hampta Pass</h3>
+              <p class="muted">5 days · Moderate</p>
+              <button class="link" data-trek="1">View details</button>
+            </div>
+          </article>
+          <article class="card">
+            <img loading="lazy"
+              src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=75"
+              alt="Alpine lake surrounded by mountains" width="900" height="600">
+            <div class="card-b">
+              <h3>Kedarkantha</h3>
+              <p class="muted">6 days · Moderate</p>
+              <button class="link" data-trek="2">View details</button>
+            </div>
+          </article>
+          <article class="card">
+            <img loading="lazy"
+              src="https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=900&q=75"
+              alt="Rugged mountain summit" width="900" height="600">
+            <div class="card-b">
+              <h3>Goecha La</h3>
+              <p class="muted">11 days · Challenging</p>
+              <button class="link" data-trek="3">View details</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec alt" id="why" aria-labelledby="why-h">
+      <div class="wrap">
+        <h2 id="why-h">Why trek with us</h2>
+        <div class="grid3">
+          <div><svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="9" cy="8" r="3" />
+              <circle cx="17" cy="9" r="2.5" />
+              <path d="M3 20c0-3.5 3-6 6-6s6 2.5 6 6M15 14.5c3 0 6 1.5 6 5.5" />
+            </svg>
+            <h3>Small groups</h3>
+            <p>No more than 10 people, so trails stay quiet and guides know your pace.</p>
+          </div>
+          <div><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" />
+              <path d="M8.5 12l2.5 2.5L16 9.5" />
+            </svg>
+            <h3>Safety first</h3>
+            <p>Wilderness-first-aid trained guides, oxygen kits and daily altitude checks.</p>
+          </div>
+          <div><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z" />
+              <circle cx="12" cy="10" r="2.5" />
+            </svg>
+            <h3>Local to the valley</h3>
+            <p>Guides, cooks and homestays from the villages you walk through.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="stories" aria-labelledby="st-h">
+      <div class="wrap narrow">
+        <h2 id="st-h">What trekkers say</h2>
+        <div class="slider" id="slider" tabindex="0" role="region" aria-roledescription="carousel"
+          aria-label="Customer stories">
+          <div class="slides" id="slides">
+            <figure>
+              <blockquote>I hadn't hiked above 3,000 m before. Our guide Tenzin adjusted the pace every single day and I
+                summited Kedarkantha smiling.</blockquote>
+              <figcaption>Meera S., Bengaluru</figcaption>
+            </figure>
+            <figure>
+              <blockquote>Ten of us, one campsite, no queue for anything. It felt like the mountain was ours for the
+                week.</blockquote>
+              <figcaption>Arjun &amp; friends, Pune</figcaption>
+            </figure>
+            <figure>
+              <blockquote>The homestay dinners were the highlight. We left knowing the names of the people who cooked
+                for us.</blockquote>
+              <figcaption>Lena K., Berlin</figcaption>
+            </figure>
+          </div>
+          <div class="dots" id="dots" role="tablist" aria-label="Choose story"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec alt" id="inquire" aria-labelledby="inq-h">
+      <div class="wrap form-wrap">
+        <div>
+          <h2 id="inq-h">Tell us where you want to go</h2>
+          <p class="muted">We reply within one working day with dates, costs and a packing list.</p>
+        </div>
+        <form id="form" novalidate>
+          <div class="f"><label for="name">Full name</label><input id="name" name="name" autocomplete="name"
+              required><small class="err" id="e-name"></small></div>
+          <div class="f"><label for="email">Email</label><input id="email" name="email" type="email"
+              autocomplete="email" required><small class="err" id="e-email"></small></div>
+          <div class="f"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel"
+              autocomplete="tel" required><small class="err" id="e-phone"></small></div>
+          <div class="f"><label for="trek">Trek you're interested in</label>
+            <select id="trek" name="trek" required>
+              <option value="">Choose a trek</option>
+              <option>Kuari Pass</option>
+              <option>Hampta Pass</option>
+              <option>Kedarkantha</option>
+              <option>Goecha La</option>
+              <option>Not sure yet</option>
+            </select><small class="err" id="e-trek"></small>
+          </div>
+          <div class="f"><label for="msg">Details</label><textarea id="msg" name="msg" rows="4" required
+              placeholder="Group size, preferred month, experience"></textarea><small class="err" id="e-msg"></small>
+          </div>
+          <button class="btn btn-primary" type="submit">Send inquiry</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="close" aria-labelledby="close-h">
+      <div class="wrap narrow center">
+        <h2 id="close-h">The trail is open. Pick your dates.</h2>
+        <a href="#inquire" class="btn btn-light">Plan my trek</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <a href="#top" class="logo">Altitude<span>Trails</span></a>
+      <nav aria-label="Footer"><a href="#treks">Treks</a><a href="#why">Why us</a><a href="#stories">Stories</a><a
+          href="#inquire">Contact</a></nav>
+      <nav aria-label="Social"><a href="#" rel="noopener">Instagram</a><a href="#" rel="noopener">YouTube</a><a href="#"
+          rel="noopener">WhatsApp</a></nav>
+    </div>
+    <p class="wrap copy">&copy; 2026 Altitude Trails. All rights reserved.</p>
+  </footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title" hidden>
+    <div class="m-box">
+      <button class="m-x" id="m-x" aria-label="Close details">&times;</button>
+      <img id="m-img" alt="" width="900" height="600">
+      <h3 id="m-title"></h3>
+      <p id="m-desc"></p>
+      <ul id="m-list"></ul>
+      <a href="#inquire" class="btn btn-primary" id="m-cta">Ask about this trek</a>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+
+</html>
